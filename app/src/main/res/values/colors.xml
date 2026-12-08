@@ -5,4 +5,7 @@
     <color name="nu_blue">#001F5B</color>
     <color name="nu_gold">#F5C400</color>
     <color name="text_gray">#555555</color>
+    <color name="reg_blue">#4472C4</color>
+    <color name="field_bg">#EDF2F4</color>
+    <color name="field_stroke">#D5DDE3</color>
 </resources>

@@ -46,7 +46,7 @@ public class MenuActivity extends AppCompatActivity {
         if (username == null) username = "student";
         tvWelcome.setText("Welcome, " + username + "!");
 
-        // Only one food can be selected at a time
+
         View.OnClickListener selectOne = v -> {
             rbFishball.setChecked(v == rbFishball);
             rbKikiam.setChecked(v == rbKikiam);

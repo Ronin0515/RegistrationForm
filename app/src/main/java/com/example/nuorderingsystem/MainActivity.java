@@ -32,6 +32,13 @@ public class MainActivity extends AppCompatActivity {
         etPassword = findViewById(R.id.etPassword);
         btnLogin = findViewById(R.id.btnLogin);
 
+
+        findViewById(R.id.tvRegister).setOnClickListener(v ->
+                startActivity(new Intent(MainActivity.this, RegisterActivity.class)));
+
+        findViewById(R.id.tvForgot).setOnClickListener(v ->
+                startActivity(new Intent(MainActivity.this, ForgotPasswordActivity.class)));
+
         btnLogin.setOnClickListener(v -> {
             String user = etUsername.getText().toString().trim();
             String pass = etPassword.getText().toString().trim();
